@@ -1,0 +1,11 @@
+# Muse Surge rules
+# Updated: 2026-12-23
+
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN,hatch-api.meta.ai
+DOMAIN,agent.meta.ai
+DOMAIN,hatch.meta.ai
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
